@@ -1,4 +1,4 @@
-**# Frontend Mentor - Recipe page solution
+\*\*# Frontend Mentor - Recipe page solution
 
 This is a solution to the [Recipe page challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/recipe-page-KiTsR8QQKm). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
 
@@ -15,8 +15,6 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
   - [Useful resources](#useful-resources)
 - [Author](#author)
 
-**Note: Delete this note and update the table of contents based on what sections you keep.**
-
 ## Overview
 
 ### Screenshot
@@ -26,8 +24,8 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [View the Source code](https://github.com/jidoG8/RECIPE-PAGE-DESIGN.git)
+- Live Site URL: [View the live project.](https://jidog8.github.io/RECIPE-PAGE-DESIGN/)
 
 ## My process
 
@@ -36,16 +34,11 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 - Semantic HTML5 markup
 - CSS custom properties
 - Flexbox
-- CSS Grid
 - Mobile-first workflow
 
 ### What I learned
 
 I learned how to use the property, table-layout: fixed; and its importance in table, i also learned the how to use border-collapse property works in CSS.
-
-```html
-<h1>Some HTML code I'm proud of</h1>
-```
 
 ````css
 table {
@@ -90,4 +83,3 @@ ol li {
 
 - Frontend Mentor - [@OjjaCaesar](https://www.frontendmentor.io/profile/OjjaCaesar)
 - LinkedIn - [@ojjacaesar](https://www.linkedin.com/in/ojja-caesar-134980345)
-**
